@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Portal - GCET Jammu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <img src="images/GCET logo.png"
+                 alt="GCET Logo"
+                 style="height: 48px; width: auto;">
+
+            <div class="title-text">
+                <h1>GCET Jammu - Student Portal</h1>
+            </div>
+        </div>
+
+        <div style="font-size: 13px;">
+            <strong id="studentName"></strong><br>
+            <span id="studentRoll"></span>
+        </div>
+    </header>
+
+    <button type="button" id="themeBtn" class="theme-btn">
+    Dark Mode
+</button>
+
+    <div class="portal-layout">
+
+        <aside class="sidebar">
+            <ul>
+                <li><a href="student-portal.html" class="active">Dashboard</a></li>
+                <li><a href="profile.html">My Profile</a></li>
+                <li><a href="courses.html">My Courses</a></li>
+                <li><a href="results.html">My Results</a></li>
+                <li><a href="#">Notice Board</a></li>
+                <li><a href="#" id="logoutBtn">Logout</a></li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+
+            <h2 id="welcomeMessage">Welcome!</h2>
+
+            <p style="color: var(--text-muted);
+                      font-size: 13px;
+                      margin-bottom: 20px;">
+                Welcome to your GCET Jammu Student Portal.
+            </p>
+
+            <div class="stats-container">
+
+                <div class="stat-box">
+                    <h3 id="displayRoll">-</h3>
+                    <p>Roll Number</p>
+                </div>
+
+                <div class="stat-box">
+                    <h3 id="displayBranch">-</h3>
+                    <p>Branch</p>
+                </div>
+
+                <div class="stat-box">
+                    <h3 id="displaySemester">-</h3>
+                    <p>Semester</p>
+                </div>
+
+            </div>
+
+            <div class="card-panel">
+                <h3 style="color: var(--primary-red);
+                           margin-bottom: 15px;">
+                    Student Information
+                </h3>
+
+                <p style="margin-bottom: 10px;">
+                    <strong>Name:</strong>
+                    <span id="displayName"></span>
+                </p>
+
+                <p style="margin-bottom: 10px;">
+                    <strong>Roll Number:</strong>
+                    <span id="displayRoll2"></span>
+                </p>
+
+                <p style="margin-bottom: 10px;">
+                    <strong>Branch:</strong>
+                    <span id="displayBranch2"></span>
+                </p>
+
+                <p>
+                    <strong>Semester:</strong>
+                    <span id="displaySemester2"></span>
+                </p>
+            </div>
+
+            <button type="button" id="logoutButton"
+                    class="btn-btn">
+                Logout
+            </button>
+
+        </main>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 GCET Jammu. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/portal.js"></script>
+
+</body>
+</html>

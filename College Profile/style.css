@@ -435,3 +435,75 @@ footer {
     font-size: 12px;
     margin-top: auto;
 }
+/* Mobile Navigation Menu */
+
+.menu-btn {
+    display: none;
+    background-color: var(--primary-dark);
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+@media screen and (max-width: 768px) {
+
+    .menu-btn {
+        display: block;
+        margin: 10px;
+    }
+
+    nav ul {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    nav ul.show {
+        display: flex;
+    }
+
+    nav ul li {
+        width: 100%;
+        text-align: center;
+    }
+}
+/* Theme Button */
+
+.theme-btn {
+    background-color: var(--primary-red);
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Dark Mode */
+
+body.dark-mode {
+    background-color: #121212;
+    color: #f1f1f1;
+}
+
+body.dark-mode .card-panel,
+body.dark-mode .feature-card,
+body.dark-mode .info-card {
+    background-color: #242424;
+    color: white;
+}
+
+body.dark-mode section,
+body.dark-mode footer {
+    color: #f1f1f1;
+}
+
+body.dark-mode input,
+body.dark-mode select,
+body.dark-mode textarea {
+    background-color: #333;
+    color: white;
+    border: 1px solid #777;
+}

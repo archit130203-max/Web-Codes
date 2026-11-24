@@ -20,8 +20,15 @@
         </div>
     </header>
 
+    <button type="button" id="themeBtn" class="theme-btn">
+    Dark Mode
+</button>
+
     <nav>
-        <ul>
+        <button type="button" id="menuBtn" class="menu-btn">
+    ☰ Menu
+</button>
+        <ul id="navMenu">
             <li><a href="index.html" class="active">Home</a></li>
             <li><a href="about.html">About</a></li>
             <li><a href="#">Academics</a></li>
@@ -39,6 +46,44 @@
         <p>Learn | Build | Grow<br>Nurturing talent, fostering innovation and shaping a better tomorrow.</p>
         <a href="login.html" class="btn-btn">Explore More &rarr;</a>
     </section>
+    
+<!-- Date and Time Section -->
+<section class="card-panel" style="margin: 25px 4%; text-align: center;">
+
+    <h3 style="color: var(--primary-red);">
+        Current Date and Time
+    </h3>
+
+    <p id="dateTime" style="margin-top: 10px;">
+        Loading date and time...
+    </p>
+
+</section>
+
+<!-- Additional College Information -->
+<section class="card-panel" style="margin: 25px 4%;">
+
+    <h2 style="color: var(--primary-red);">
+        More About GCET Jammu
+    </h2>
+
+    <button type="button" id="infoBtn"
+            class="btn-btn" style="margin-top: 15px;">
+        Show More Information
+    </button>
+
+    <div id="collegeInfo" style="display: none; margin-top: 15px;">
+
+        <p style="font-size: 14px; line-height: 1.7;">
+            Govt. College of Engineering and Technology, Jammu
+            provides quality technical education to students.
+            The college focuses on practical learning, research,
+            innovation and overall student development.
+        </p>
+
+    </div>
+
+</section>
 
     <section class="features-grid">
         <div class="feature-card">
@@ -62,6 +107,8 @@
     <footer>
         <p>&copy; 2026 GCET Jammu. All Rights Reserved.</p>
     </footer>
+
+    <script src="js/script.js"></script>
 
 </body>
 </html>
