@@ -20,8 +20,7 @@
         </div>
     </header>
 
-    <button type="button" id="themeBtn" class="theme-btn">
-    Dark Mode
+
 </button>
 
     <nav>
@@ -29,11 +28,16 @@
             <li><a href="index.html">Home</a></li>
             <li><a href="about.html">About</a></li>
             <li><a href="#">Academics</a></li>
-            <li><a href="admission.html" class="active">Admissions</a></li>
+            <a href="admission.php" class="active">Admissions</a>
             <li><a href="dashboard.html">Students</a></li>
             <li><a href="faculty.html">Faculty</a></li>
             <li><a href="gallery.html">Gallery</a></li>
             <li><a href="#">Contact</a></li>
+            <li class="theme-nav-btn">
+    <button type="button" id="themeBtn" class="theme-btn">
+        Dark Mode
+    </button>
+</li>
             <li class="login-nav-btn"><a href="login.html">Student Login</a></li>
         </ul>
     </nav>
@@ -42,18 +46,30 @@
         <div class="card-panel">
             <h2 style="color: var(--primary-red); text-align: center; margin-bottom: 25px;">Student Admission Form</h2>
             
-            <form id="admissionForm" novalidate>
+            <form id="admissionForm" action="process_admission.php" method="POST">
                 <div class="form-row">
-                    <div class="form-group">
-                        <label for="fullname">Full Name *</label>
-                        <input type="text" id="fullname" name="fullname" placeholder="Enter your name" required>
-                    </div>
+    <div class="form-group">
+        <label for="fullname">Full Name *</label>
+        <input type="text" id="fullname" name="fullname" placeholder="Enter your name" required>
+    </div>
 
-                    <div class="form-group">
-                        <label for="dob">Date of Birth *</label>
-                        <input type="date" id="dob" name="dob" required>
-                    </div>
-                </div>
+    <div class="form-group">
+        <label for="roll_number">Roll Number *</label>
+        <input type="text" id="roll_number" name="roll_number" placeholder="Enter your roll number" required>
+    </div>
+</div>
+
+<div class="form-row">
+    <div class="form-group">
+        <label for="dob">Date of Birth *</label>
+        <input type="date" id="dob" name="dob" required>
+    </div>
+
+    <div class="form-group">
+        <label for="email">Email *</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+    </div>
+</div>
 
                 <div class="form-row">
                     <div class="form-group">
@@ -110,6 +126,8 @@
     <footer>
         <p>&copy; 2026 GCET Jammu. All Rights Reserved.</p>
     </footer>
+
+    <script src="js/theme.js"></script>
 
     <script src="js/validation.js"></script>
 

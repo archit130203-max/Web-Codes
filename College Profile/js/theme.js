@@ -1,30 +1,41 @@
-// Get Theme Button
-const themeButton = document.getElementById("themeBtn");
 
-// Check Saved Theme
-const savedTheme = localStorage.getItem("theme");
+document.addEventListener("DOMContentLoaded", function () {
+    const themeButton = document.getElementById("themeBtn");
 
-// Apply Saved Theme
-if (savedTheme === "dark") {
-    document.body.classList.add("dark-mode");
-    themeButton.textContent = "Light Mode";
-}
+    // Restore the saved theme
+    const savedTheme = localStorage.getItem("theme");
 
-// Change Theme on Button Click
-themeButton.addEventListener("click", function() {
-
-    document.body.classList.toggle("dark-mode");
-
-    if (document.body.classList.contains("dark-mode")) {
-
-        localStorage.setItem("theme", "dark");
-        themeButton.textContent = "Light Mode";
-
+    if (savedTheme === "dark") {
+        document.body.classList.add("dark-mode");
     } else {
-
-        localStorage.setItem("theme", "light");
-        themeButton.textContent = "Dark Mode";
-
+        document.body.classList.remove("dark-mode");
     }
 
+    // Update button text
+    function updateButtonText() {
+        if (themeButton) {
+            themeButton.textContent =
+                document.body.classList.contains("dark-mode")
+                    ? "Light Mode"
+                    : "Dark Mode";
+        }
+    }
+
+    updateButtonText();
+
+    // Change and save theme
+    if (themeButton) {
+        themeButton.addEventListener("click", function () {
+            document.body.classList.toggle("dark-mode");
+
+            localStorage.setItem(
+                "theme",
+                document.body.classList.contains("dark-mode")
+                    ? "dark"
+                    : "light"
+            );
+
+            updateButtonText();
+        });
+    }
 });
