@@ -445,3 +445,70 @@ showCount();
 showCart();
 
 showWishlist();
+// Image Slider
+
+var slides = [
+
+    "images/Zeb-Thunder-pic-red-1.webp",
+
+    "images/images.jpg",
+
+    "images/Screenshot 2026-10-27 215611.png",
+
+    "images/Screenshot 2026-10-27 215852.png"
+
+];
+
+var slideIndex = 0;
+
+
+function showSlide() {
+
+    var image = document.getElementById("slideImage");
+
+    if (image != null) {
+
+        image.src = slides[slideIndex];
+
+    }
+
+}
+
+
+function nextSlide() {
+
+    slideIndex++;
+
+    if (slideIndex >= slides.length) {
+
+        slideIndex = 0;
+
+    }
+
+    showSlide();
+
+}
+
+
+function previousSlide() {
+
+    slideIndex--;
+
+    if (slideIndex < 0) {
+
+        slideIndex = slides.length - 1;
+
+    }
+
+    showSlide();
+
+}
+
+
+// Automatic Image Change
+
+if (document.getElementById("slideImage") != null) {
+
+    setInterval(nextSlide, 3000);
+
+}
