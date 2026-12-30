@@ -1,57 +1,41 @@
-# Student Record Management System (Laravel + MySQL)
+# Student Record Management System
 
-A small project for Web Technology (BCST33) / Lab (BCSL33), GCET Jammu, 2025 batch.
+A small web project made with Laravel, PHP and MySQL.
 
-## What it does
-Add, view, search, edit and delete student records, show grades, and show a dashboard.
+## About Laravel
+Laravel is a free PHP framework for building web applications.
+It follows the MVC pattern:
 
-## How to run (Windows)
-1. Install XAMPP (PHP 8.2 or newer), Composer and Git.
-2. Start **Apache** and **MySQL** in XAMPP.
-3. Open http://localhost/phpmyadmin, go to the SQL tab, and run `database.sql`.
-4. In a terminal: `composer create-project laravel/laravel my-project`
-5. Copy the `app`, `database`, `public`, `resources` and `routes` folders from this repository folder
-   into `my-project`. Choose "Replace" when asked.
-6. Open `my-project/.env` and set (remove any `#` in front of these lines):
+- **Model:** handles the data in the database
+- **View:** the pages the user sees (Blade files)
+- **Controller:** connects the Model and the View
 
-       DB_CONNECTION=mysql
-       DB_HOST=127.0.0.1
-       DB_PORT=3306
-       DB_DATABASE=student_db
-       DB_USERNAME=root
-       DB_PASSWORD=
+## About the project
+This project stores student records. You can:
 
-7. Inside `my-project` run:
+- Add, view, edit and delete students
+- Search by name or roll number
+- See each student's grade
+- View total students, average marks and topper on the dashboard
+- Switch between dark and light mode
 
-       php artisan migrate
-       php artisan db:seed --class=StudentSeeder
-       php artisan serve
+## Technologies used
+PHP, Laravel, MySQL, HTML, CSS, Bootstrap and JavaScript
 
-8. Open http://127.0.0.1:8000
-
-## Git (Unit I)
-    git init
-    git add .
-    git commit -m "Student record system"
-Then create an empty repository on GitHub and follow the push commands it shows.
-
-## Syllabus topics and where they are
-| Topic | Where |
+## Project folders
+| Folder or file | What it contains |
 |---|---|
-| HTTP, client-server, web API | `routes/web.php`, `/api/students` |
-| HTML5 semantic tags, forms, tables, validation, accessibility | `resources/views` |
-| CSS variables, Flexbox, Grid, media queries, Bootstrap | `public/css/style.css`, layout |
-| DOM, events, validation, localStorage, JSON, Fetch | `public/js/app.js` |
-| PHP form handling, OOP | `StudentController.php`, `GradeCalculator.php` |
-| SQL injection and XSS protection | Eloquent, Blade `{{ }}`, `@csrf` (CSRF) |
-| MySQL CRUD | controller + migration |
-| Laravel MVC | Model, Views, Controller |
+| `app` | Model, Controller and grade class |
+| `database` | Table structure and sample data |
+| `resources` | Web pages (Blade views) |
+| `routes` | URLs of the project |
+| `public` | CSS and JavaScript |
+| `database.sql` | Creates the database |
 
-## Viva questions
-- **What is MVC?** Model handles data, View shows it, Controller connects them.
-- **What is a migration?** PHP code that creates or changes database tables.
-- **What is Eloquent?** Laravel's way to use database rows as PHP objects.
-- **Why `@csrf`?** It stops other websites from submitting forms as the user.
-- **How is XSS stopped?** `{{ }}` converts special characters to plain text.
-- **How is SQL injection stopped?** Eloquent sends values separately from the SQL.
-- **What happens on Save?** Route -> Controller -> validation -> Model -> MySQL -> redirect.
+## How to run
+1. Create a new Laravel project with Composer.
+2. Copy the `app`, `database`, `public`, `resources` and `routes` folders into it.
+3. Set the MySQL database details in the `.env` file.
+4. Run `php artisan migrate`
+5. Run `php artisan db:seed --class=StudentSeeder`
+6. Run `php artisan serve`
