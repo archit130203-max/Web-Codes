@@ -10,7 +10,7 @@ Add, view, search, edit and delete student records, show grades, and show a dash
 2. Start **Apache** and **MySQL** in XAMPP.
 3. Open http://localhost/phpmyadmin, go to the SQL tab, and run `database.sql`.
 4. In a terminal: `composer create-project laravel/laravel my-project`
-5. Copy the `app`, `database`, `public`, `resources` and `routes` folders from this zip
+5. Copy the `app`, `database`, `public`, `resources` and `routes` folders from this repository folder
    into `my-project`. Choose "Replace" when asked.
 6. Open `my-project/.env` and set (remove any `#` in front of these lines):
 
