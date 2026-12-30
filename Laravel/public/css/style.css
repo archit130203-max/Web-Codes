@@ -1,0 +1,24 @@
+:root { --bg: #f5f7fb; --text: #1d2433; --card: #ffffff; --accent: #1f4e8c; }
+body.dark { --bg: #121722; --text: #e8ecf5; --card: #1d2433; --accent: #0f2a4d; }
+
+body { background: var(--bg); color: var(--text); }
+h1 { font-size: 1.8rem; margin-bottom: 1rem; }
+
+/* Flexbox navbar */
+.topbar { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; padding: .8rem 1.2rem; background: var(--accent); }
+.topbar a { color: #fff; text-decoration: none; }
+.topbar .brand { font-weight: 700; margin-right: auto; }
+
+/* Grid dashboard and form */
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.stat { background: var(--card); border-radius: 10px; padding: 1.2rem; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+.stat h2 { font-size: 1rem; }
+.stat p { font-size: 1.6rem; margin: 0; }
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+
+body.dark .table { --bs-table-bg: var(--card); --bs-table-color: var(--text); --bs-table-striped-color: var(--text); }
+
+/* Responsive: one column on phones */
+@media (max-width: 600px) {
+    .stats, .form-grid { grid-template-columns: 1fr; }
+}
